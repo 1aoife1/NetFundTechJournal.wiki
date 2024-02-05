@@ -1,4 +1,4 @@
-A brief (one sentence) summary describing what you did in the lab.
+**A brief (one sentence) summary describing what you did in the lab.**
 
 In this lab, I utilized packet tracer to simulate how certain network infrastructures might operate in real life.
 
