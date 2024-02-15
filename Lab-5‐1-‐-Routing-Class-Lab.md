@@ -1,0 +1,3 @@
+In this lab, I created a more complex network and analyzed ARP traffic and how it travels through multiple networks. I also used a sniffer to identify network traffic passing through. 
+
+I connected to the empty router using extra modules that I placed in the physical port. I then used a mixture of copper cross over and normal pass through wires to connect everything. I then set the network addresses for every component of the network and could ping computers across the network.
